@@ -1,4 +1,4 @@
-# Data Analysis Exaples
+# Data Analysis Examples
 
 > A comprehensive collection of advanced data science and machine learning projects demonstrating knowledge in supervised learning, unsupervised learning, model interpretability, and business analytics
 
